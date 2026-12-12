@@ -1,0 +1,3 @@
+*.sbatch text eol=lf
+# Unified diff context lines can contain a single space by design.
+*.diff whitespace=-blank-at-eol

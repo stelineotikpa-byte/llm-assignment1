@@ -1,0 +1,5 @@
+Command: python -B -m pytest -q -p no:cacheprovider tests/test_student.py::test_attention_averages_only_visible_values
+Exit: 0
+
+.                                                                        [100%]
+1 passed in 3.46s

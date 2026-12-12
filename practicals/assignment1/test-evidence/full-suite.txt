@@ -1,0 +1,5 @@
+Command: python -B -m pytest -q -p no:cacheprovider assignment1/tests
+Exit: 0
+
+.......                                                                  [100%]
+7 passed in 5.18s

@@ -1,0 +1,10 @@
+--- a/assignment1/code/model.py
++++ b/assignment1/code/model.py
+@@ -58,7 +58,6 @@
+ 
+         scores = (q @ k.transpose(-2, -1)) / math.sqrt(head_dim)
+         future = torch.ones((steps, steps), device=x.device, dtype=torch.bool).triu(diagonal=1)
+-        scores = scores.masked_fill(future, float("-inf"))
+         weights = F.softmax(scores, dim=-1, dtype=torch.float32).to(v.dtype)
+         attended = (weights @ v).transpose(1, 2).reshape(batch, steps, width)
+         return self.out(attended)

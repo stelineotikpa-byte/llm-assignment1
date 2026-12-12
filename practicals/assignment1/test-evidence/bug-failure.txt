@@ -1,0 +1,26 @@
+Command: python -B -m pytest -q -p no:cacheprovider tests/test_student.py::test_attention_averages_only_visible_values
+Exit: 1
+
+F                                                                        [100%]
+================================== FAILURES ===================================
+_________________ test_attention_averages_only_visible_values _________________
+
+    def test_attention_averages_only_visible_values():
+        attn = Attention(Config(vocab_size=8, width=2, heads=1))
+        with torch.no_grad():
+            attn.qkv.weight.zero_()
+            attn.qkv.weight[4:].copy_(torch.eye(2))  # V = input; Q and K are zero.
+            attn.out.weight.copy_(torch.eye(2))
+            x = torch.tensor([[[2., 0.], [4., 0.], [12., 0.]]])
+            output = attn(x, torch.ones(3, 1), torch.zeros(3, 1))
+>       torch.testing.assert_close(output, torch.tensor([[[2., 0.], [3., 0.], [6., 0.]]]))
+E       AssertionError: Tensor-likes are not close!
+E
+E       Mismatched elements: 2 / 6 (33.3%)
+E       Greatest absolute difference: 4.0 at index (0, 0, 0) (up to 1e-05 allowed)
+E       Greatest relative difference: 2.0 at index (0, 0, 0) (up to 1.3e-06 allowed)
+
+tests\test_student.py:29: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_student.py::test_attention_averages_only_visible_values - A...
+1 failed in 3.31s
