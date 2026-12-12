@@ -10,4 +10,4 @@ Run from `practicals/` with the course environment: `python -B -m pytest -q -p n
 
 The bug was introduced only in a temporary copy of `assignment1/code` and `assignment1/tests`. From the temporary root containing `code/` and `tests/`, apply [the one-line diff](missing-causal-mask.diff) with `git apply -p2 /path/to/missing-causal-mask.diff`, then run `python -B -m pytest -q -p no:cacheprovider tests/test_student.py::test_attention_averages_only_visible_values`. See [failure](bug-failure.txt) and [pass after restoring the mask](restored-pass.txt). The working implementation retained its mask throughout.
 
-AI assistance: the agent implemented the tests and ran the isolated demonstration. The student chose the three behaviors and the mask bug and identified the equal-score test's limitation.
+AI assistance: I chose the three test behaviours and the mask bug, and identified the equal-score test's limitation. I used an AI coding agent to implement the tests and run the isolated demonstration. See the [report](../report.md) for the full declaration.
