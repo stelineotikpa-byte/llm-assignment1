@@ -4,7 +4,7 @@ This assignment compares SiLU and GELU in the gated feed-forward layer of a smal
 
 - [Final report (one-page PDF)](practicals/assignment1/report.pdf) · [Markdown source](practicals/assignment1/report.md)
 - [Public Hugging Face model repository](https://huggingface.co/Steline/llm-assignment1): `baseline/` contains SiLU and `variant/` contains GELU.
-- Full verified revision: [`483c2451bc51792ca4fd2a58eb94c6030337c274`](https://huggingface.co/Steline/llm-assignment1/tree/483c2451bc51792ca4fd2a58eb94c6030337c274) · [Upload receipt](a1-receipt.json)
+- Full verified revision: [`44b2ba7c550aa3467c93697d8ed08e030a5b31f9`](https://huggingface.co/Steline/llm-assignment1/tree/44b2ba7c550aa3467c93697d8ed08e030a5b31f9) · [Upload receipt](a1-receipt.json)
 - [Tests and deliberate-bug evidence](practicals/assignment1/test-evidence/README.md) · [Final GPU metrics](practicals/assignment1/gpu-results/results-a1-gpu/summary.json)
 
 ## Reproduce the assignment
