@@ -7,7 +7,7 @@ This assignment compares SiLU and GELU in the gated feed-forward layer of a smal
 - Full verified revision: [`af985d42434665cf1d38ab3a995bdbbe48d413e6`](https://huggingface.co/Steline/llm-assignment1/tree/af985d42434665cf1d38ab3a995bdbbe48d413e6) · [Upload receipt](a1-receipt.json)
 - [Tests and deliberate-bug evidence](practicals/assignment1/test-evidence/README.md) · [Final GPU metrics](practicals/assignment1/gpu-results/results-a1-gpu/summary.json)
 
-## Reproduce the assignment
+## Reproduction Instructions
 
 Follow the [environment setup](practicals/setup.md) and [official assignment instructions](practicals/assignment1/assignment.md) to download the pinned data, split it (validation fraction `0.01`, seed `0`), train the 4,096-token tokenizer once, and prepare the laptop and final data. The dataset, environments, and checkpoints are intentionally not in Git.
 
